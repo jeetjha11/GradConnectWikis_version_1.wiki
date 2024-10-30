@@ -32,11 +32,11 @@ Create a `.env` file in the root directories of both the backend and frontend, a
 
 #### Backend (.env)
 
-```plaintext
-PORT=5000  //changable 
-MONGO_URI=your_mongo_db_connection_string
-JWT_SECRET=your_jwt_secret_key
-NODE_ENV=development```
+
+- PORT=5000  //changable 
+- MONGO_URI=your_mongo_db_connection_string
+- JWT_SECRET=your_jwt_secret_key
+- NODE_ENV=development
 
 ####  Frontend (.env)
 - REACT_APP_BACKEND_URL=http://localhost:5000
